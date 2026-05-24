@@ -43,6 +43,7 @@ flutter:
     - assets/images/img_9.png
     - assets/images/img_10.png
     - assets/images/img_13.jpg
+    - assets/images/img_12.png
   #   - images/a_dot_ham.jpeg
 
   # An image asset can refer to one or more resolution-specific "variants", see

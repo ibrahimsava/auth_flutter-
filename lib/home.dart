@@ -13,7 +13,10 @@ class _HomeState extends State<Home> {
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: Colors.white,
-      body: SafeArea(
+      body: SingleChildScrollView(
+          scrollDirection: Axis.vertical,
+          child:
+      SafeArea(
         child:
       Column(
         children: [
@@ -280,6 +283,7 @@ class _HomeState extends State<Home> {
 
 
           SingleChildScrollView(
+            scrollDirection: Axis.horizontal,
 
             child:  Row(
 
@@ -288,27 +292,101 @@ class _HomeState extends State<Home> {
                 Padding(padding:
                 EdgeInsets.only(top: 20, left: 20),
                 child:
+                    Column(
+
+                      children: [
+
+                        Container(
+                  width: 200,
+                  height: 200,
+                  decoration: BoxDecoration(
+                 boxShadow: [
+                BoxShadow(
+                color: Colors.grey.withOpacity(0.2),
+                    blurRadius: 8,
+                ),
+
+                     ],
+
+
+                  ),
+
+                  child:
+
+                  Image.asset("assets/images/img_12.png"),
+                  
+                ),
+
+              ]
+                    )
+                ),
+
+                SizedBox(width: 15,),
 
                 Container(
                   width: 200,
                   height: 200,
                   decoration: BoxDecoration(
-            boxShadow: [
-                BoxShadow(
-                color: Colors.grey.withOpacity(0.2),
-                    blurRadius: 8,
-                ),
-                     ]
+                    boxShadow: [
+                      BoxShadow(
+                        color: Colors.grey.withOpacity(0.2),
+                        blurRadius: 8,
+                      ),
+
+                    ],
+
 
                   ),
-                )
-                )
+
+                  child: Image.asset("assets/images/img_13.jpg"),
+                ),
+
+                SizedBox(width: 15,),
+
+                Container(
+                  width: 200,
+                  height: 200,
+                  decoration: BoxDecoration(
+                    boxShadow: [
+                      BoxShadow(
+                        color: Colors.grey.withOpacity(0.2),
+                        blurRadius: 8,
+                      ),
+
+                    ],
+
+
+                  ),
+
+                  child: Image.asset("assets/images/img_13.jpg"),
+                ),
+
+
+
 
               ],
             ),
 
 
-          )
+          ),
+
+
+          SizedBox(height: 15,),
+
+
+
+          Text("Good food levery!"),
+          Text("Good food levery!"),
+          Text("Good food levery!"),
+          Text("Good food levery!"),
+          Text("Good food levery!"),
+          Text("Good food levery!"),
+          
+          
+          
+          IconButton(onPressed: (){
+            Navigator.pushNamed(context, '/produits');
+          }, icon: Icon(Icons.arrow_forward_ios)),
 
 
 
@@ -317,6 +395,7 @@ class _HomeState extends State<Home> {
       )
 
         ,)
+      )
 
     );
   }
