@@ -1,3 +1,5 @@
+import 'package:authentification_project/login_page.dart';
+import 'package:authentification_project/register_page.dart';
 import 'package:flutter/material.dart';
 
 
@@ -9,6 +11,10 @@ class Produits extends StatefulWidget {
 }
 
 class _ProduitsState extends State<Produits> {
+
+
+
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -363,16 +369,43 @@ class _ProduitsState extends State<Produits> {
                       ),
                     ]
                 ),
-
-
-
-
-
+                
               ],
             )
 
             )
         ),
+      
+      bottomNavigationBar: NavigationBar(
+
+        onDestinationSelected: (int index) {
+          if (index == 0) Navigator.pushNamed(context, "/produits");
+          if (index == 1) Navigator.pushNamed(context, "/produits");
+          if (index == 2) Navigator.pushNamed(context, "/log");
+        },
+
+        destinations:
+      const [
+        NavigationDestination(
+          icon: Icon(Icons.home_outlined),
+          selectedIcon: Icon(Icons.home,
+              color: Colors.green),
+            label: 'Accueil',
+        ),
+        NavigationDestination(
+          icon: Icon(Icons.favorite_border),
+          selectedIcon: Icon(Icons.favorite,
+              color: Colors.green),
+          label: 'Favoris',
+        ),
+        NavigationDestination(
+          icon: Icon(Icons.person_outline),
+          selectedIcon: Icon(Icons.person,
+              color: Colors.green),
+            label: 'Profil',
+            ),
+      ]
+        ,),
 
     );
   }
