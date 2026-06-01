@@ -15,9 +15,15 @@ dependencies:
     sdk: flutter
 
 
+  google_maps_flutter: ^2.6.0
+
+
+
 
   cupertino_icons: ^1.0.8
   http: ^1.6.0
+  google_maps_flutter_android: ^2.19.10
+
 
 dev_dependencies:
   flutter_test:

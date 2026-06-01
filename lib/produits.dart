@@ -62,7 +62,7 @@ class _ProduitsState extends State<Produits> {
                         child: Icon(Icons.notification_add,
                         size: 30,),
                       )
-          
+
                ]
                     
                 ),
@@ -380,7 +380,7 @@ class _ProduitsState extends State<Produits> {
 
         onDestinationSelected: (int index) {
           if (index == 0) Navigator.pushNamed(context, "/produits");
-          if (index == 1) Navigator.pushNamed(context, "/produits");
+          if (index == 1) Navigator.pushNamed(context, "/map");
           if (index == 2) Navigator.pushNamed(context, "/log");
         },
 

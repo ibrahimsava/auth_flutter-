@@ -4,8 +4,11 @@ import 'register_page.dart'; //
 import 'log.dart';
 import 'home.dart';
 import 'produits.dart';
+import 'package:authentification_project/map/map.dart';
+
 
 void main() {
+  WidgetsFlutterBinding.ensureInitialized();// Cette ligne est oour la map
   runApp(const MyApp());
 }
 
@@ -24,6 +27,7 @@ class MyApp extends StatelessWidget {
         '/log' : (context) => Log(),
         '/home' : (context) => Home(),
         '/produits' : (context) => Produits(),
+        '/map' : (context) => Maps(),
 
 
       },
